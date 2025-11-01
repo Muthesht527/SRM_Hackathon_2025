@@ -1,0 +1,28 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 16px;
+  background: #f6f8fb;
+}
+
+.container {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.left, .right {
+  flex: 1;
+  min-width: 340px;
+}
+
+.card {
+  background: white;
+  padding: 16px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(20,30,60,0.08);
+}
+
+h1 { margin-top: 0; }
+h2 { margin-bottom: 8px; }
+#previewWrap { text-align:center; margin-top:8px; max-height:380px; overflow:auto; }

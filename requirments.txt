@@ -1,0 +1,11 @@
+# model & detection
+ultralytics>=8.0.20
+torch>=2.0.0
+
+# rest (from previous step)
+Flask>=2.3
+opencv-python>=4.9
+pillow>=10.0
+exifread>=3.0.0
+pandas>=2.0
+python-dotenv>=1.0

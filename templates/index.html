@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Illegal Parking Zone Mapping</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Illegal Parking Zone Mapping</h1>
+
+    <section class="left">
+      <div class="card">
+        <h2>Upload Image</h2>
+        <form id="uploadForm" enctype="multipart/form-data">
+          <input type="file" id="imageInput" name="image" accept="image/*" required>
+          <div style="margin-top:8px;">
+            <input type="text" id="note" name="note" placeholder="Optional note (e.g., 'No parking sign visible')">
+          </div>
+          <div style="margin-top:8px;">
+            <button type="submit">Upload</button>
+          </div>
+        </form>
+        <div id="uploadStatus"></div>
+        <hr>
+        <h3>Image Preview (click to set location)</h3>
+        <div id="previewWrap">
+          <img id="previewImage" src="" alt="No preview" style="max-width:100%;">
+        </div>
+        <div id="previewHelp" style="font-size: 0.9rem; color: #555;">
+          After uploading, click on the image to choose the location; or click a point on the map.
+        </div>
+      </div>
+    </section>
+
+    <section class="right">
+      <div class="card">
+        <h2>Map</h2>
+        <div id="map" style="height:520px;"></div>
+        <div style="margin-top:10px;">
+          <button id="refreshBtn">Refresh Markers</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet-draw@1.0.4/dist/leaflet.draw.css"
+  />
+  <script src="https://unpkg.com/leaflet-draw@1.0.4/dist/leaflet.draw.js"></script>
+
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
